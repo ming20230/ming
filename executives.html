@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ผู้บริหาร - วิทยาลัยพณิชยการบางนา</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #003366;
+            --light-blue: #00a8e8;
+            --bg-color: #f4f7f9;
+            --text-dark: #333333;
+            --text-gray: #666666;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* --- Header --- */
+        .main-header {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 30px 0 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo-container { display: flex; justify-content: center; align-items: center; gap: 15px; margin-bottom: 20px; }
+        .site-logo { width: 70px; height: 70px; border-radius: 50%; background-color: white; padding: 5px; }
+        .logo-container h1 { margin: 0; font-size: 2.2rem; font-weight: 600; }
+        .nav-links { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 35px; }
+        .nav-links a { color: white; text-decoration: none; font-size: 1.1rem; opacity: 0.8; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { opacity: 1; font-weight: 500; text-decoration: underline; text-underline-offset: 5px; }
+        
+        /* --- Main Content --- */
+        .container {
+            flex: 1;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .page-title { font-size: 2rem; color: var(--primary-blue); margin-bottom: 40px; font-weight: 600; border-left: 5px solid var(--primary-blue); padding-left: 15px; display: inline-block; }
+        
+        /* ผู้อำนวยการอยู่ตรงกลาง */
+        .director-section {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        
+        /* บังคับรองผู้อำนวยการเรียง 4 คอลัมน์ในแถวเดียว */
+        .deputy-section {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* บังคับ 4 กล่องเรียงกัน */
+            gap: 20px;
+        }
+        
+        /* --- Card Styles --- */
+        .manager-card {
+            background: white;
+            padding: 25px 15px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            text-align: center;
+            border-bottom: 4px solid var(--light-blue);
+        }
+        .manager-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        
+        .manager-card img {
+            width: 140px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .manager-card h3 { font-size: 1.1rem; margin: 0 0 5px 0; color: var(--primary-blue); font-weight: 600; }
+        .manager-card p { font-size: 0.85rem; color: var(--text-gray); margin: 0; line-height: 1.4; }
+        .position-role { font-size: 0.85rem; color: var(--light-blue); font-weight: 500; display: block; }
+
+        /* ให้รองรับมือถือด้วย (ถ้าจอกว้างไม่พอก็จะปรับลงมาเอง) */
+        @media (max-width: 992px) { .deputy-section { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 576px) { .deputy-section { grid-template-columns: 1fr; } }
+
+        .footer { background-color: #e9f0f5; padding: 20px; color: var(--text-gray); text-align: center; border-top: 1px solid #dcdcdc; margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="BNCC.jpg" alt="โลโก้วิทยาลัย" class="site-logo">
+            <h1>วิทยาลัยพณิชยการบางนา</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">หน้าแรก</a></li>
+                <li><a href="executives.html" class="active">ผู้บริหาร</a></li>
+                <li><a href="it-staff.html">บุคลากร</a></li>
+                <li><a href="students.html">นักเรียน</a></li>
+                <li><a href="major.html">สาขาวิชา</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="page-title">คณะผู้บริหาร</h2>
+
+        <section class="director-section">
+            <div class="manager-card" style="width: 250px;">
+                <img src="director.jpg" alt="ผู้อำนวยการ">
+                <h3>นางสาวรุ่งนภา ปุณยานุเดช</h3>
+                <p>ผู้อำนวยการ<br>วิทยาลัยพณิชยการบางนา</p>
+            </div>
+        </section>
+
+        <section class="deputy-section">
+            <div class="manager-card">
+                <img src="deputy1.jpeg" alt="รองฝ่ายบริหารทรัพยากร">
+                <h3>นางสาวรัตติยา วานิชกลาง</h3>
+                <p>รองผู้อำนวยการ<br><span class="position-role">ฝ่ายบริหารทรัพยากร</span></p>
+            </div>
+            <div class="manager-card">
+                <img src="deputy2.jpeg" alt="รองฝ่ายแผนงานฯ">
+                <h3>นางสาวสุจิตรา เกิดผล</h3>
+                <p>รองผู้อำนวยการ<br><span class="position-role">ฝ่ายแผนงานและความร่วมมือ</span></p>
+            </div>
+            <div class="manager-card">
+                <img src="deputy3.jpg" alt="รองฝ่ายพัฒนากิจการฯ">
+                <h3>นางสาวเอมอร อุปชีวะ</h3>
+                <p>รองผู้อำนวยการ<br><span class="position-role">ฝ่ายพัฒนากิจการนักเรียนฯ</span></p>
+            </div>
+            <div class="manager-card">
+                <img src="deputy4.jpg" alt="รองฝ่ายวิชาการ">
+                <h3>นางสาวอุรชา สารสรรค์</h3>
+                <p>รองผู้อำนวยการ<br><span class="position-role">ฝ่ายวิชาการ</span></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        &copy; 2026 วิทยาลัยพณิชยการบางนา | สังกัดสำนักงานคณะกรรมการการอาชีวศึกษา
+    </footer>
+</body>
+</html>

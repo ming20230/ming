@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก - วิทยาลัยพณิชยการบางนา</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-blue: #003366; --text-dark: #333333; --text-gray: #666666; }
+        body { font-family: 'Prompt', sans-serif; margin: 0; background-color: #f4f7f9; color: var(--text-dark); display: flex; flex-direction: column; min-height: 100vh; }
+        
+        /* Header CSS */
+        .main-header { background-color: var(--primary-blue); color: white; padding: 30px 0 20px 0; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .logo-container { display: flex; justify-content: center; align-items: center; gap: 15px; margin-bottom: 20px; }
+        .site-logo { width: 70px; height: 70px; border-radius: 50%; background-color: white; object-fit: contain; padding: 5px; }
+        .logo-container h1 { margin: 0; font-size: 2.2rem; font-weight: 600; }
+        .nav-links { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 35px; }
+        .nav-links a { color: white; text-decoration: none; font-size: 1.1rem; opacity: 0.8; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { opacity: 1; font-weight: 500; text-decoration: underline; text-underline-offset: 5px; }
+        
+        /* Content CSS */
+        .container { flex: 1; max-width: 1200px; margin: 40px auto; padding: 0 20px; text-align: center; }
+        .hero-title { font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 10px; }
+        .hero-subtitle { font-size: 1.2rem; color: var(--text-gray); margin-bottom: 30px; }
+        .hero-img { width: 100%; max-width: 800px; height: 400px; object-fit: cover; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); background-color: #ddd; }
+        
+        .footer { background-color: #e9f0f5; padding: 20px; color: var(--text-gray); text-align: center; border-top: 1px solid #dcdcdc; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="BNCC.jpg" alt="โลโก้วิทยาลัย" class="site-logo">
+            <h1>วิทยาลัยพณิชยการบางนา</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">หน้าแรก</a></li>
+                <li><a href="executives.html">ผู้บริหาร</a></li>
+                <li><a href="it-staff.html">บุคลากร</a></li>
+                <li><a href="students.html">นักเรียน</a></li>
+                <li><a href="major.html">สาขาวิชา</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="hero-title">ยินดีต้อนรับสู่ วิทยาลัยพณิชยการบางนา</h2>
+        <p class="hero-subtitle">สถาบันการศึกษาที่มุ่งเน้นความเป็นเลิศด้านวิชาชีพและเทคโนโลยี</p>
+        <img src="BN1.jpg" alt="ภาพบรรยากาศวิทยาลัย" class="hero-img">
+    </main>
+
+    <footer class="footer">
+        &copy; 2026 วิทยาลัยพณิชยการบางนา | สังกัดสำนักงานคณะกรรมการการอาชีวศึกษา
+    </footer>
+</body>
+</html>
